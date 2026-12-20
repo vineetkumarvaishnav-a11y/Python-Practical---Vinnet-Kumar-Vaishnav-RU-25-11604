@@ -1,6 +1,5 @@
-
-# Name: Vinnet Kumar Vaishnav
-# ERP ID: RU-25-11604
+# Name: Samriddh Kamde
+# ERP ID: RU-25-11281
 # Unit: 2
 # Question: 2.2
 
@@ -77,7 +76,7 @@ def main():
                 print("Sorted list:", values, "| Index:", binary_search(values, target))
             elif choice == "5":
                 print(greet())
-                print(greet(name="Vinnet", message="Hello"))
+                print(greet(name="Samriddh", message="Hello"))
                 local_example = "This variable is local to main()."
                 print(local_example, "| Global operation count:", operations)
             elif choice == "6":
